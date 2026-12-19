@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-12T11:40:12",
+  "updated": "2026-12-19T00:59:04",
   "source": "USDA AMS Weekly National Chicken Report",
-  "report_date": "12/07/2026",
+  "report_date": "12/14/2026",
   "items": [
     {
       "name": "Breast - B/S",
-      "price": "$1.19/lb",
-      "raw_cents": 118.94,
-      "change": "+3.6%"
+      "price": "$1.24/lb",
+      "raw_cents": 124.13,
+      "change": "+4.4%"
     },
     {
       "name": "Drumsticks",
-      "price": "$0.59/lb",
-      "raw_cents": 58.98,
-      "change": "+2.0%"
+      "price": "$0.60/lb",
+      "raw_cents": 60.06,
+      "change": "+1.8%"
     },
     {
       "name": "Thighs - B/S",
       "price": "$1.58/lb",
-      "raw_cents": 157.91,
-      "change": "-1.2%"
+      "raw_cents": 157.61,
+      "change": "-0.2%"
     },
     {
       "name": "Backs and Necks St",
-      "price": "$0.10/lb",
-      "raw_cents": 9.65,
-      "change": "-4.4%"
+      "price": "$0.09/lb",
+      "raw_cents": 8.99,
+      "change": "-6.8%"
     },
     {
       "name": "Breast - Line Run",
-      "price": "$1.01/lb",
-      "raw_cents": 100.93,
-      "change": "-2.1%"
+      "price": "$1.00/lb",
+      "raw_cents": 100.0,
+      "change": "-0.9%"
     },
     {
       "name": "Breast With Ribs",
-      "price": "$1.10/lb",
-      "raw_cents": 110.09,
-      "change": "-0.3%"
+      "price": "$1.12/lb",
+      "raw_cents": 111.76,
+      "change": "+1.5%"
     },
     {
       "name": "Frames",
       "price": "$0.08/lb",
-      "raw_cents": 8.44,
-      "change": "+0.1%"
+      "raw_cents": 7.74,
+      "change": "-8.3%"
     },
     {
       "name": "Gizzards and Heart",
-      "price": "$0.89/lb",
-      "raw_cents": 89.42,
-      "change": "-1.7%"
+      "price": "$0.91/lb",
+      "raw_cents": 90.81,
+      "change": "+1.6%"
     }
   ]
 }
